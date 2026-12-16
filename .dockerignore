@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log*
+.npm
+.git
+.gitignore
+test
+coverage
+reports
+Jenkinsfile
+compose.yaml
+Dockerfile
+.dockerignore
+*.md
+.env
